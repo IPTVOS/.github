@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "profile",
+    "eyebrow": "IPTV panel software",
+    "title": "Hosted for you",
+    "tagline": "Streams and data on your own servers. Open-source tools around it."
+  },
+  {
+    "slug": "iptvos",
+    "eyebrow": "IPTV panel",
+    "title": "IPTV OS panel",
+    "tagline": "Lines, resellers, channels, VOD, load balancers and a shop."
+  },
+  {
+    "slug": "iptvos-stb-emulator",
+    "eyebrow": "Open source · MIT · Windows",
+    "title": "STB Emulator",
+    "tagline": "A free, MAG-compatible set-top box emulator for Windows."
+  },
+  {
+    "slug": "whmcs-module",
+    "eyebrow": "Open source · MIT · WHMCS",
+    "title": "WHMCS module",
+    "tagline": "Sell IPTV OS lines from WHMCS: provisioning and a management addon."
+  },
+  {
+    "slug": "iptvos-app",
+    "eyebrow": "Android app",
+    "title": "Player app",
+    "tagline": "One APK for Android TV, Fire TV, phones and tablets."
+  },
+  {
+    "slug": "iptvblog",
+    "eyebrow": "Partner publication",
+    "title": "IPTVBlog",
+    "tagline": "Guides, comparisons and reviews for IPTV panel operators."
+  },
+  {
+    "slug": "iptvos-discord",
+    "eyebrow": "Community",
+    "title": "Discord server as code",
+    "tagline": "Roles, channels, permissions and AutoMod, applied by one script."
+  }
+]
