@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/IPTVOS/.github/blob/main/SECURITY.md
+    about: Do not open a public issue. Report it privately as described here.
+  - name: Help with your panel or your account
+    url: https://iptv-os.com/customer
+    about: Open a support ticket in your customer area on iptv-os.com.
+  - name: Documentation
+    url: https://docs.iptv-os.com
+    about: Guides and reference for the IPTV OS panel and its tools.
+  - name: Discord
+    url: https://discord.gg/V3rVVaVP2H
+    about: Questions and chat with the IPTV OS community.
