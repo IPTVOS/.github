@@ -58,7 +58,8 @@ sections a policy depends on (the STB Emulator's *Code signing policy* and
   too.
 - The pitch is the repository's GitHub description, word for word.
 - The link line has 2–4 links that exist for this repository. Leave out
-  *Download* when there are no releases.
+  *Download* when there are no releases, and *Docs* when docs.iptv-os.com
+  has no page for it (link the repository's own docs instead).
 
 ## The banner
 
@@ -100,7 +101,7 @@ Flat-square, navy label, mint value, one line, at most five, in this order:
 | CI | `github/actions/workflow/status` | – |
 | Licence | `github/license` | – |
 | Website | static | static |
-| Docs | static | static |
+| Docs | static, if docs.iptv-os.com has a page for it | static |
 
 ```md
 [![Release](https://img.shields.io/github/v/release/IPTVOS/REPO?style=flat-square&labelColor=0b1220&color=34d399&label=release)](https://github.com/IPTVOS/REPO/releases)
@@ -130,8 +131,8 @@ badges. No download counters, star counters or "made with" badges.
 </p>
 ```
 
-Repositories with a trademark note keep it directly above the footer (the
-STB Emulator: "Not affiliated with Infomir").
+A trademark note goes directly under the header, as a quote, so nobody
+misses it (the STB Emulator: "Not affiliated with Infomir").
 
 ## Tone
 
