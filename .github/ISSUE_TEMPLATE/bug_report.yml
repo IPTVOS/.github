@@ -1,0 +1,74 @@
+name: Bug report
+description: Report a reproducible problem in IPTV OS 2.0, website or an IPTVOS tool.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please use made-up values: no real portal URLs, MAC addresses, keys or customer data.
+        Security problems are not bugs to report here: see [SECURITY.md](https://github.com/IPTVOS/.github/blob/main/SECURITY.md).
+  - type: dropdown
+    id: product
+    attributes:
+      label: Affected product
+      options:
+        - IPTV OS 2.0 panel
+        - Installer or update
+        - Website or Marketplace
+        - STB Emulator
+        - WHMCS module
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Give the exact release and channel. For the website, enter the page path without query parameters.
+      placeholder: e.g. 2.0.0 Stable
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system and anything else that matters (Windows version, WHMCS and PHP version, device).
+      placeholder: Ubuntu 26.04 LTS, amd64 or browser and OS
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. …
+        2. …
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: Describe the error. Remove personal information and credentials from screenshots.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Relevant log lines, with URLs, MAC addresses and keys removed.
+      render: text
+  - type: checkboxes
+    id: public-report
+    attributes:
+      label: Before submitting
+      options:
+        - label: I removed credentials, personal information and server addresses from the report and attachments.
+          required: true

@@ -1,0 +1,33 @@
+name: Feature request
+description: Suggest something new or a change.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Search existing requests first. Keep account details and server addresses private.
+  - type: input
+    id: product
+    attributes:
+      label: Product and area
+      placeholder: IPTV OS 2.0, media library
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do, and what gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you suggest
+      description: How it could work. Screens or examples help.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you do today instead
+      description: Workarounds or other tools you use.

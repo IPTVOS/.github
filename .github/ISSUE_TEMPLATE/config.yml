@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private security report
+    url: https://github.com/IPTVOS/.github/blob/main/SECURITY.md
+    about: Choose the private reporting channel for the affected project.
+  - name: IPTV OS 2.0 operator guide
+    url: https://docs.iptv-os.com/
+    about: Prepare an Ubuntu server and plan your first setup.
+  - name: Community help
+    url: https://iptv-os.com/discord
+    about: Ask general questions in the questions-and-bugs forum. Keep account details private.
